@@ -1,0 +1,219 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-label="Iker Brandão — Desenvolvedor Full-Stack e Criador de Produtos">
+<title>Iker Brandão — Desenvolvedor Full-Stack e Criador de Produtos</title>
+<defs>
+    <linearGradient id="cab-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B0A1F"/>
+      <stop offset="1" stop-color="#0A1430"/>
+    </linearGradient>
+    <linearGradient id="cab-borda" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="320">
+      <stop offset="0" stop-color="#6A5ACD"/>
+      <stop offset="0.5" stop-color="#00D4FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <radialGradient id="cab-luz" cx="0.15" cy="0" r="0.9">
+      <stop offset="0" stop-color="#6A5ACD" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#6A5ACD" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="cab-clip"><rect width="1000" height="320" rx="18"/></clipPath>
+  <linearGradient id="nome-grad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="520" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#00D4FF"/>
+    <stop offset="0.5" stop-color="#B9B2FF"/>
+    <stop offset="1" stop-color="#A855F7"/>
+    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="1040 0" dur="8s" repeatCount="indefinite"/>
+  </linearGradient>
+  <radialGradient id="blob-roxo"><stop offset="0" stop-color="#6A5ACD" stop-opacity="0.55"/><stop offset="1" stop-color="#6A5ACD" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blob-ciano"><stop offset="0" stop-color="#00D4FF" stop-opacity="0.32"/><stop offset="1" stop-color="#00D4FF" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blob-rosa"><stop offset="0" stop-color="#A855F7" stop-opacity="0.38"/><stop offset="1" stop-color="#A855F7" stop-opacity="0"/></radialGradient>
+  <radialGradient id="nucleo" cx="0.35" cy="0.3">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="0.25" stop-color="#00D4FF"/>
+    <stop offset="1" stop-color="#6A5ACD"/>
+  </radialGradient>
+  <radialGradient id="halo"><stop offset="0" stop-color="#00D4FF" stop-opacity="0.55"/><stop offset="1" stop-color="#00D4FF" stop-opacity="0"/></radialGradient>
+  <pattern id="grade" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#FFFFFF" stroke-opacity="0.06"/>
+  </pattern>
+  <radialGradient id="grade-fade" cx="0.5" cy="0.55" r="0.65">
+    <stop offset="0" stop-color="#FFFFFF"/>
+    <stop offset="1" stop-color="#000000"/>
+  </radialGradient>
+  <mask id="grade-mask"><rect width="1000" height="320" fill="url(#grade-fade)"/></mask>
+  <linearGradient id="meteoro" x1="0" x2="1">
+    <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.9"/>
+  </linearGradient>
+  <clipPath id="tag-clip"><rect x="60" y="66" width="0" height="30"><animate attributeName="width" values="0;0;260" keyTimes="0;0.35;1" dur="1.6s" fill="freeze"/></rect></clipPath>
+</defs>
+<style>
+  .estrela { fill: #FFFFFF; opacity: .15; animation: piscar 4s ease-in-out infinite; }
+  @keyframes piscar { 0%,100% { opacity: .12 } 50% { opacity: .85 } }
+
+  .blob { animation: flutuar 18s ease-in-out infinite; }
+  .blob.b2 { animation-duration: 22s; animation-direction: reverse; }
+  .blob.b3 { animation-duration: 26s; }
+  @keyframes flutuar {
+    0%,100% { transform: translate(0,0) }
+    33% { transform: translate(90px,30px) }
+    66% { transform: translate(-60px,-20px) }
+  }
+
+  .meteoro { animation: meteoro 9s linear infinite 3s; opacity: 0; }
+  @keyframes meteoro {
+    0% { transform: translate(-200px,-60px); opacity: 0 }
+    2% { opacity: 1 }
+    10% { transform: translate(700px,200px); opacity: 0 }
+    100% { transform: translate(700px,200px); opacity: 0 }
+  }
+
+  .tag { font: 500 16px 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; fill: #00D4FF; }
+  .tag .sinal { fill: #5B6390; }
+
+  .nome { font: 800 72px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; letter-spacing: -1px; }
+  .nome-traco { fill: none; stroke: url(#nome-grad); stroke-width: 1.6; stroke-dasharray: 900; stroke-dashoffset: 900;
+    animation: desenhar 2.2s cubic-bezier(.6,0,.3,1) .4s forwards, sumir .8s ease 2.2s forwards; }
+  .nome-cheio { fill: url(#nome-grad); opacity: 0; animation: aparecer 1s ease 1.6s forwards; }
+  @keyframes desenhar { to { stroke-dashoffset: 0 } }
+  @keyframes sumir { to { opacity: 0 } }
+  @keyframes aparecer { to { opacity: 1 } }
+
+  .sub { font: 400 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #E6EDF3; opacity: 0; animation: subir .9s ease 1.9s forwards; }
+  .sub .ponto { fill: #00D4FF; }
+  .sub .forte { font-weight: 600; }
+  @keyframes subir { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+
+  .chip { opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop .5s cubic-bezier(.3,1.6,.5,1) forwards; }
+  .chip-txt { font: 600 13px 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; fill: #E6EDF3; text-anchor: middle; }
+  @keyframes pop { from { opacity: 0; transform: scale(.6) } to { opacity: 1; transform: scale(1) } }
+
+  .orbita { opacity: 0; animation: aparecer 1.2s ease forwards; }
+  .nucleo { transform-box: fill-box; transform-origin: center; animation: pulsar 3.2s ease-in-out infinite; }
+  .halo { transform-box: fill-box; transform-origin: center; animation: halo 3.2s ease-out infinite; }
+  @keyframes pulsar { 0%,100% { transform: scale(1) } 50% { transform: scale(1.06) } }
+  @keyframes halo { 0% { transform: scale(.6); opacity: .9 } 100% { transform: scale(1.9); opacity: 0 } }
+  .mono-ib { font: 800 26px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #0B0A1F; text-anchor: middle; letter-spacing: -1px; }
+</style>
+
+<g clip-path="url(#cab-clip)">
+  
+  <rect width="1000" height="320" rx="18" fill="url(#cab-bg)"/>
+  <rect width="1000" height="320" rx="18" fill="url(#cab-luz)"/>
+  <rect width="1000" height="320" fill="url(#grade)" mask="url(#grade-mask)"/>
+  <circle class="blob" cx="180" cy="40" r="260" fill="url(#blob-roxo)"/>
+  <circle class="blob b2" cx="840" cy="300" r="240" fill="url(#blob-ciano)"/>
+  <circle class="blob b3" cx="560" cy="-20" r="200" fill="url(#blob-rosa)"/>
+  <g>
+    <circle class="estrela" cx="0.3" cy="167.9" r="1.56" style="animation-delay:1.32s;animation-duration:3.63s"/>
+    <circle class="estrela" cx="196.3" cy="312.3" r="1.27" style="animation-delay:2.65s;animation-duration:3.27s"/>
+    <circle class="estrela" cx="107.1" cy="261.0" r="1.77" style="animation-delay:2.26s;animation-duration:3.24s"/>
+    <circle class="estrela" cx="247.4" cy="60.2" r="1.02" style="animation-delay:0.52s;animation-duration:4.92s"/>
+    <circle class="estrela" cx="534.4" cy="270.2" r="1.56" style="animation-delay:0.39s;animation-duration:4.12s"/>
+    <circle class="estrela" cx="131.0" cy="276.0" r="1.20" style="animation-delay:2.36s;animation-duration:3.85s"/>
+    <circle class="estrela" cx="233.5" cy="3.9" r="0.63" style="animation-delay:4.97s;animation-duration:5.25s"/>
+    <circle class="estrela" cx="785.8" cy="182.7" r="1.60" style="animation-delay:3.12s;animation-duration:3.53s"/>
+    <circle class="estrela" cx="375.6" cy="85.5" r="1.06" style="animation-delay:3.20s;animation-duration:3.59s"/>
+    <circle class="estrela" cx="52.8" cy="169.2" r="0.81" style="animation-delay:2.27s;animation-duration:3.49s"/>
+    <circle class="estrela" cx="192.8" cy="20.7" r="1.88" style="animation-delay:2.73s;animation-duration:2.77s"/>
+    <circle class="estrela" cx="993.3" cy="138.8" r="1.51" style="animation-delay:0.93s;animation-duration:4.13s"/>
+    <circle class="estrela" cx="995.4" cy="60.8" r="1.49" style="animation-delay:2.00s;animation-duration:3.82s"/>
+    <circle class="estrela" cx="747.0" cy="57.0" r="1.65" style="animation-delay:4.03s;animation-duration:2.79s"/>
+    <circle class="estrela" cx="29.7" cy="42.9" r="1.43" style="animation-delay:1.90s;animation-duration:3.25s"/>
+    <circle class="estrela" cx="506.7" cy="166.8" r="0.73" style="animation-delay:4.92s;animation-duration:3.55s"/>
+    <circle class="estrela" cx="768.3" cy="84.9" r="1.47" style="animation-delay:4.58s;animation-duration:3.90s"/>
+    <circle class="estrela" cx="440.8" cy="294.9" r="1.21" style="animation-delay:4.89s;animation-duration:3.46s"/>
+    <circle class="estrela" cx="794.2" cy="277.0" r="1.57" style="animation-delay:2.79s;animation-duration:4.98s"/>
+    <circle class="estrela" cx="531.2" cy="98.4" r="1.05" style="animation-delay:1.56s;animation-duration:3.84s"/>
+    <circle class="estrela" cx="566.8" cy="208.8" r="0.68" style="animation-delay:2.45s;animation-duration:3.87s"/>
+    <circle class="estrela" cx="9.5" cy="224.3" r="1.10" style="animation-delay:2.23s;animation-duration:5.31s"/>
+    <circle class="estrela" cx="125.2" cy="137.1" r="0.98" style="animation-delay:2.05s;animation-duration:3.23s"/>
+    <circle class="estrela" cx="365.7" cy="227.3" r="1.82" style="animation-delay:0.09s;animation-duration:3.93s"/>
+    <circle class="estrela" cx="821.6" cy="170.5" r="0.76" style="animation-delay:2.00s;animation-duration:2.89s"/>
+    <circle class="estrela" cx="812.4" cy="125.3" r="0.70" style="animation-delay:2.99s;animation-duration:3.51s"/>
+    <circle class="estrela" cx="253.6" cy="123.7" r="1.01" style="animation-delay:3.08s;animation-duration:3.11s"/>
+    <circle class="estrela" cx="284.5" cy="316.5" r="0.86" style="animation-delay:3.31s;animation-duration:4.04s"/>
+    <circle class="estrela" cx="784.6" cy="40.7" r="1.07" style="animation-delay:1.11s;animation-duration:3.40s"/>
+    <circle class="estrela" cx="168.2" cy="306.1" r="1.54" style="animation-delay:2.95s;animation-duration:4.05s"/>
+    <circle class="estrela" cx="489.3" cy="117.1" r="0.98" style="animation-delay:1.95s;animation-duration:3.73s"/>
+    <circle class="estrela" cx="429.3" cy="103.0" r="1.06" style="animation-delay:0.54s;animation-duration:4.69s"/>
+    <circle class="estrela" cx="409.4" cy="3.2" r="1.06" style="animation-delay:2.68s;animation-duration:3.08s"/>
+    <circle class="estrela" cx="870.3" cy="292.1" r="1.85" style="animation-delay:3.97s;animation-duration:3.20s"/>
+    <circle class="estrela" cx="509.9" cy="63.1" r="1.73" style="animation-delay:4.06s;animation-duration:5.45s"/>
+    <circle class="estrela" cx="344.2" cy="201.1" r="1.48" style="animation-delay:4.46s;animation-duration:2.87s"/>
+    <circle class="estrela" cx="680.0" cy="318.9" r="1.87" style="animation-delay:0.65s;animation-duration:3.61s"/>
+    <circle class="estrela" cx="40.4" cy="173.7" r="0.83" style="animation-delay:2.53s;animation-duration:2.97s"/>
+    <circle class="estrela" cx="793.0" cy="80.0" r="0.88" style="animation-delay:1.69s;animation-duration:4.74s"/>
+    <circle class="estrela" cx="414.3" cy="306.4" r="1.35" style="animation-delay:2.26s;animation-duration:4.41s"/>
+    <circle class="estrela" cx="937.2" cy="157.7" r="1.20" style="animation-delay:0.43s;animation-duration:4.76s"/>
+    <circle class="estrela" cx="151.3" cy="183.0" r="1.39" style="animation-delay:1.72s;animation-duration:3.67s"/>
+    <circle class="estrela" cx="222.1" cy="261.0" r="1.23" style="animation-delay:3.25s;animation-duration:4.03s"/>
+    <circle class="estrela" cx="57.0" cy="201.7" r="1.48" style="animation-delay:0.76s;animation-duration:4.91s"/>
+    <circle class="estrela" cx="213.3" cy="15.8" r="1.20" style="animation-delay:3.69s;animation-duration:5.39s"/>
+    <circle class="estrela" cx="535.6" cy="13.6" r="1.44" style="animation-delay:1.91s;animation-duration:4.00s"/>
+  </g>
+  <line class="meteoro" x1="0" y1="0" x2="120" y2="34" stroke="url(#meteoro)" stroke-width="1.6" stroke-linecap="round"/>
+
+  <text class="tag" x="64" y="88" clip-path="url(#tag-clip)"><tspan class="sinal">&lt;</tspan>olá, mundo<tspan class="sinal"> /&gt;</tspan></text>
+
+  <text class="nome nome-traco" x="60" y="168">Iker Brandão</text>
+  <text class="nome nome-cheio" x="60" y="168">Iker Brandão</text>
+
+  <text class="sub" x="64" y="210"><tspan class="forte">Desenvolvedor Full-Stack</tspan><tspan class="ponto"> ◆ </tspan>Criador de Produtos</text>
+
+  <g class="chip" style="animation-delay:2.3s">
+      <rect x="64" y="236" width="73.0" height="30" rx="15" fill="#6A5ACD" fill-opacity="0.14" stroke="#6A5ACD" stroke-opacity="0.65"/>
+      <text x="100.5" y="256" class="chip-txt">React</text>
+    </g>
+    <g class="chip" style="animation-delay:2.42s">
+      <rect x="147" y="236" width="90.2" height="30" rx="15" fill="#6A5ACD" fill-opacity="0.14" stroke="#00D4FF" stroke-opacity="0.65"/>
+      <text x="192.1" y="256" class="chip-txt">Node.js</text>
+    </g>
+    <g class="chip" style="animation-delay:2.54s">
+      <rect x="247.2" y="236" width="90.2" height="30" rx="15" fill="#6A5ACD" fill-opacity="0.14" stroke="#6A5ACD" stroke-opacity="0.65"/>
+      <text x="292.3" y="256" class="chip-txt">Flutter</text>
+    </g>
+    <g class="chip" style="animation-delay:2.6599999999999997s">
+      <rect x="347.4" y="236" width="98.8" height="30" rx="15" fill="#6A5ACD" fill-opacity="0.14" stroke="#00D4FF" stroke-opacity="0.65"/>
+      <text x="396.8" y="256" class="chip-txt">Firebase</text>
+    </g>
+    <g class="chip" style="animation-delay:2.78s">
+      <rect x="456.2" y="236" width="64.4" height="30" rx="15" fill="#6A5ACD" fill-opacity="0.14" stroke="#6A5ACD" stroke-opacity="0.65"/>
+      <text x="488.4" y="256" class="chip-txt">SaaS</text>
+    </g>
+
+  <g>
+    <g transform="rotate(-24 832 160)" class="orbita" style="animation-delay:1s">
+      <path d="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0" fill="none" stroke="#00D4FF" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="9" fill="#00D4FF" fill-opacity="0.25">
+        <animateMotion dur="7s" repeatCount="indefinite" path="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0"/>
+      </circle>
+      <circle r="4.5" fill="#00D4FF">
+        <animateMotion dur="7s" repeatCount="indefinite" path="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0"/>
+      </circle>
+    </g>
+    <g transform="rotate(36 832 160)" class="orbita" style="animation-delay:1.25s">
+      <path d="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0" fill="none" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="9" fill="#A855F7" fill-opacity="0.25">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0"/>
+      </circle>
+      <circle r="4.5" fill="#A855F7">
+        <animateMotion dur="9s" repeatCount="indefinite" path="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0"/>
+      </circle>
+    </g>
+    <g transform="rotate(96 832 160)" class="orbita" style="animation-delay:1.5s">
+      <path d="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0" fill="none" stroke="#FF5FD2" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="3 6"/>
+      <circle r="9" fill="#FF5FD2" fill-opacity="0.25">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0"/>
+      </circle>
+      <circle r="4.5" fill="#FF5FD2">
+        <animateMotion dur="11s" repeatCount="indefinite" path="M 694 160 a 138 46 0 1 0 276 0 a 138 46 0 1 0 -276 0"/>
+      </circle>
+    </g>
+    <circle class="halo" cx="832" cy="160" r="40" fill="url(#halo)"/>
+    <g class="nucleo">
+      <circle cx="832" cy="160" r="36" fill="url(#nucleo)"/>
+      <text class="mono-ib" x="832" y="169">IB</text>
+    </g>
+  </g>
+</g>
+
+  <rect x="0.75" y="0.75" width="998.5" height="318.5" rx="17.25" fill="none" stroke="url(#cab-borda)" stroke-width="1.5" stroke-opacity="0.8"/>
+</svg>
