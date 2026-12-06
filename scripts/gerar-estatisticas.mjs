@@ -106,7 +106,7 @@ function linguagens(repos) {
   const soma = new Map();
   for (const r of repos.nodes) {
     for (const e of r.languages.edges) {
-      const atual = soma.get(e.node.name) ?? { nome: e.node.name, cor: e.node.color || COR.roxo, bytes: 0 };
+      const atual = soma.get(e.node.name) ?? { nome: e.node.name, cor: e.node.color || COR.ferrugem, bytes: 0 };
       atual.bytes += e.size;
       soma.set(e.node.name, atual);
     }
@@ -134,12 +134,12 @@ function cartaoAtividade(u) {
   const estrelas = u.repositories.nodes.reduce((n, r) => n + r.stargazerCount, 0);
 
   const metricas = [
-    { rot: 'Contribuições', val: cc.contributionCalendar.totalContributions, cor: COR.ciano },
-    { rot: 'Commits', val: cc.totalCommitContributions, cor: COR.violeta },
-    { rot: 'Pull requests', val: cc.totalPullRequestContributions, cor: COR.verde },
-    { rot: 'Issues', val: cc.totalIssueContributions, cor: COR.rosa },
-    { rot: 'Estrelas recebidas', val: estrelas, cor: '#FFC857' },
-    { rot: 'Repositórios públicos', val: u.repositories.totalCount, cor: COR.roxo },
+    { rot: 'Contribuições', val: cc.contributionCalendar.totalContributions, cor: COR.mapa },
+    { rot: 'Commits', val: cc.totalCommitContributions, cor: COR.camisa },
+    { rot: 'Pull requests', val: cc.totalPullRequestContributions, cor: COR.oliva },
+    { rot: 'Issues', val: cc.totalIssueContributions, cor: COR.sabao },
+    { rot: 'Estrelas recebidas', val: estrelas, cor: COR.areia },
+    { rot: 'Repositórios públicos', val: u.repositories.totalCount, cor: COR.ferrugem },
   ];
 
   const TW = 184;
@@ -153,7 +153,7 @@ function cartaoAtividade(u) {
       const x = X0 + (i % 3) * (TW + GX);
       const y = Y0 + Math.floor(i / 3) * (TH + GY);
       return `<g class="bloco" style="animation-delay:${(0.15 + i * 0.1).toFixed(2)}s">
-    <rect x="${x}" y="${y}" width="${TW}" height="${TH}" rx="12" fill="#FFFFFF" fill-opacity="0.035" stroke="${COR.borda}"/>
+    <rect x="${x}" y="${y}" width="${TW}" height="${TH}" rx="12" fill="${COR.painel}" stroke="${COR.borda}" stroke-width="1.5"/>
     <rect x="${x}" y="${y + 18}" width="3" height="${TH - 36}" rx="1.5" fill="${mt.cor}"/>
     <text class="valor" x="${x + 20}" y="${y + 42}">${num(mt.val)}</text>
     <text class="rotulo" x="${x + 20}" y="${y + 64}">${esc(mt.rot)}</text>
@@ -206,19 +206,14 @@ function cartaoAtividade(u) {
 
   const corpo = `
 <defs>${m.defs}
-  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="${COR.ciano}" stop-opacity="0.35"/>
-    <stop offset="1" stop-color="${COR.ciano}" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="traco" gradientUnits="userSpaceOnUse" x1="${GX0}" x2="${GX1}">
-    <stop offset="0" stop-color="${COR.roxo}"/>
-    <stop offset="1" stop-color="${COR.ciano}"/>
-  </linearGradient>
+  <pattern id="area" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="4" cy="4" r="1.6" fill="${COR.mapa}" fill-opacity="0.55"/>
+  </pattern>
   <clipPath id="revelar"><rect x="0" y="0" width="0" height="${H}"><animate attributeName="width" from="0" to="${W}" begin="0.8s" dur="2.2s" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1" keyTimes="0;1"/></rect></clipPath>
 </defs>
 <style>
   .cab { font: 600 13px ${FONTE.mono}; fill: ${COR.suave}; letter-spacing: 1px; }
-  .cab .c { fill: ${COR.ciano}; }
+  .cab .c { fill: ${COR.mapa}; }
   .valor { font: 800 28px ${FONTE.sans}; fill: ${COR.texto}; }
   .rotulo { font: 500 13px ${FONTE.sans}; fill: ${COR.suave}; }
   .mini { font: 400 12px ${FONTE.sans}; fill: ${COR.apagado}; }
@@ -231,21 +226,22 @@ function cartaoAtividade(u) {
   @keyframes encher { to { stroke-dashoffset: var(--alvo) } }
   @keyframes pulso { 0% { transform: scale(1); opacity: .9 } 100% { transform: scale(3.2); opacity: 0 } }
 </style>
+${m.sombra}
 <g clip-path="url(#est-clip)">
   ${m.fundo}
-  <text class="cab" x="32" y="42"><tspan class="c">//</tspan> ATIVIDADE NOS ÚLTIMOS 12 MESES</text>
+  <text class="cab" x="32" y="42"><tspan class="c">//</tspan> RELATÓRIO DO PROJETO MAYHEM · ÚLTIMOS 12 MESES</text>
   ${blocos}
   <line x1="636" y1="64" x2="636" y2="242" stroke="${COR.borda}"/>
-  ${anel(730, atual, maior, 'Sequência atual', COR.ciano, 0.5)}
-  ${anel(884, maior, maior, 'Maior sequência', COR.violeta, 0.65)}
+  ${anel(730, atual, maior, 'Sequência atual', COR.mapa, 0.5)}
+  ${anel(884, maior, maior, 'Maior sequência', COR.camisa, 0.65)}
   <text class="cab" x="32" y="278"><tspan class="c">//</tspan> CONTRIBUIÇÕES POR SEMANA</text>
   <line x1="${GX0}" y1="${GY1}" x2="${GX1}" y2="${GY1}" stroke="${COR.borda}"/>
   <g clip-path="url(#revelar)">
     <path d="${area}" fill="url(#area)"/>
-    <path d="${linha}" fill="none" stroke="url(#traco)" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="${linha}" fill="none" stroke="${COR.ferrugem}" stroke-width="3" stroke-linejoin="round"/>
   </g>
-  <circle class="ponto" cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="4" fill="${COR.ciano}"/>
-  <circle cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="4" fill="${COR.ciano}" opacity="0"><animate attributeName="opacity" to="1" begin="2.8s" dur=".3s" fill="freeze"/></circle>
+  <circle class="ponto" cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="4" fill="${COR.ferrugem}"/>
+  <circle cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="5" fill="${COR.texto}" stroke="${COR.tinta}" stroke-width="2" opacity="0"><animate attributeName="opacity" to="1" begin="2.8s" dur=".3s" fill="freeze"/></circle>
 </g>
 ${m.borda}`;
 
@@ -296,7 +292,7 @@ function cartaoLinguagens(u) {
 </defs>
 <style>
   .cab { font: 600 13px ${FONTE.mono}; fill: ${COR.suave}; letter-spacing: 1px; }
-  .cab .c { fill: ${COR.ciano}; }
+  .cab .c { fill: ${COR.mapa}; }
   .nome { font: 600 15px ${FONTE.sans}; fill: ${COR.texto}; }
   .pct { font: 600 14px ${FONTE.mono}; fill: ${COR.suave}; text-anchor: end; }
   .seg { transform-box: fill-box; transform-origin: left center; animation: crescer .8s cubic-bezier(.6,0,.2,1) both; }
@@ -305,6 +301,7 @@ function cartaoLinguagens(u) {
   @keyframes crescer { from { transform: scaleX(0) } to { transform: scaleX(1) } }
   @keyframes subir { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
 </style>
+${m.sombra}
 <g clip-path="url(#lin-clip)">
   ${m.fundo}
   <text class="cab" x="32" y="42"><tspan class="c">//</tspan> LINGUAGENS MAIS USADAS NOS MEUS REPOSITÓRIOS</text>

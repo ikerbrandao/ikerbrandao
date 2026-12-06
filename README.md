@@ -1,3 +1,8 @@
+<!--
+  Primeira regra do clube do código: você não fala sobre o clube do código.
+  Segunda regra do clube do código: você NÃO fala sobre o clube do código.
+  Se você chegou até aqui, já faz parte do Projeto Mayhem.
+-->
 <p align="center">
   <img src="./assets/cabecalho.svg" width="100%" alt="Iker Brandão — Desenvolvedor Full-Stack e Criador de Produtos" />
 </p>
@@ -7,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/terminal.svg" width="100%" alt="Sou o Iker Brandão, desenvolvedor full-stack autodidata. Construo produtos reais do zero, da ideia à produção, unindo código, design e automação. Foco em SaaS, mobile, web, automação e arquitetura. Sempre entregando, sempre aprendendo." />
+  <img src="./assets/terminal.svg" width="100%" alt="Sou o Iker Brandão, desenvolvedor full-stack autodidata. Construo produtos reais do zero, da ideia à produção, unindo código, design e automação. Foco em SaaS, mobile, web, automação e arquitetura. Regras do clube do código: você não fala sobre o clube do código. Sempre entregando, sempre aprendendo." />
 </p>
 
 <p align="center">
@@ -47,15 +52,17 @@
 </p>
 
 <p align="center">
-  <a href="mailto:ikermagno@gmail.com"><img src="https://img.shields.io/badge/E--mail-Fale%20comigo-6A5ACD?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0A1F" alt="E-mail" /></a>
+  <a href="mailto:ikermagno@gmail.com"><img src="https://img.shields.io/badge/E--mail-Fale%20comigo-C9472F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=100E0B" alt="E-mail" /></a>
   &nbsp;
-  <a href="https://github.com/ikerbrandao"><img src="https://img.shields.io/badge/GitHub-ikerbrandao-00D4FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0A1F" alt="GitHub" /></a>
+  <a href="https://github.com/ikerbrandao"><img src="https://img.shields.io/badge/GitHub-ikerbrandao-457775?style=for-the-badge&logo=github&logoColor=white&labelColor=100E0B" alt="GitHub" /></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ikerbrandao&label=visitas%20no%20perfil&color=6A5ACD&style=flat-square" alt="Visitas no perfil" />
+  <img src="https://komarev.com/ghpvc/?username=ikerbrandao&label=visitas%20no%20perfil&color=C9472F&labelColor=100E0B&style=flat-square" alt="Visitas no perfil" />
 </p>
 
 <p align="center">
   <img src="./assets/rodape.svg" width="100%" alt="Obrigado pela visita" />
 </p>
+
+<!-- O nome dele era Robert Paulson. -->

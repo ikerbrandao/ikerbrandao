@@ -1,29 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="96" viewBox="0 0 1000 96" role="img" aria-label="01 / QUEM SOU Sobre mim">
-<title>01 / QUEM SOU Sobre mim</title>
-<defs>
-  <linearGradient id="tg" gradientUnits="userSpaceOnUse" x1="416.3" x2="583.7" spreadMethod="reflect">
-    <stop offset="0" stop-color="#00D4FF"/>
-    <stop offset="0.5" stop-color="#C9C3FF"/>
-    <stop offset="1" stop-color="#A855F7"/>
-    <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="335 0" dur="6s" repeatCount="indefinite"/>
-  </linearGradient>
-  <linearGradient id="le" gradientUnits="userSpaceOnUse" x1="382.3" x2="52.3">
-    <stop offset="0" stop-color="#6A5ACD"/><stop offset="1" stop-color="#6A5ACD" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="ld" gradientUnits="userSpaceOnUse" x1="617.7" x2="947.7">
-    <stop offset="0" stop-color="#00D4FF"/><stop offset="1" stop-color="#00D4FF" stop-opacity="0"/>
-  </linearGradient>
-</defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="104" viewBox="0 0 1000 104" role="img" aria-label="REGRA Nº 1 · QUEM SOU Sobre mim">
+<title>REGRA Nº 1 · QUEM SOU Sobre mim</title>
 <style>
-  .num { font: 600 13px 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; fill: #00D4FF; text-anchor: middle; letter-spacing: 3px; opacity: 0; animation: surgir .8s ease .1s forwards; }
-  .tit { font: 800 30px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: url(#tg); text-anchor: middle; opacity: 0; animation: subir .8s ease .25s forwards; }
-  .linha { transform-box: fill-box; animation: crescer 1.1s cubic-bezier(.6,0,.2,1) .4s both; }
+  .num { font: 700 13px 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; fill: #C8301F; text-anchor: middle; letter-spacing: 3px; opacity: 0; animation: surgir .6s ease .1s forwards; }
+  .faixa { transform-box: fill-box; transform-origin: center; animation: carimbo .55s cubic-bezier(.2,1.5,.4,1) .2s both; }
+  .tit { font: 900 28px 'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #EFE6D2; text-anchor: middle; letter-spacing: 1px; }
+  .linha { transform-box: fill-box; animation: crescer 1s cubic-bezier(.6,0,.2,1) .6s both; }
   .linha.e { transform-origin: right center; }
   .linha.d { transform-origin: left center; }
-  .gema { opacity: 0; animation: surgir .6s ease .9s forwards, brilho 2.4s ease-in-out 1.5s infinite; }
+  .gema { opacity: 0; animation: surgir .5s ease .9s forwards, brilho 2.4s ease-in-out 1.5s infinite; }
   .faisca { animation: correr 3.2s ease-in-out 1.4s infinite; opacity: 0; }
   @keyframes surgir { to { opacity: 1 } }
-  @keyframes subir { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
+  @keyframes carimbo { from { opacity: 0; transform: rotate(-2deg) scale(1.7) } to { opacity: 1; transform: rotate(-2deg) scale(1) } }
   @keyframes crescer { from { transform: scaleX(0) } to { transform: scaleX(1) } }
   @keyframes brilho { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
   @keyframes correr {
@@ -33,12 +20,19 @@
     100% { transform: translateX(var(--dx)); opacity: 0 }
   }
 </style>
-<text class="num" x="500" y="24">01 / QUEM SOU</text>
-<text class="tit" x="500" y="66" textLength="167.4" lengthAdjust="spacing">Sobre mim</text>
-<rect class="linha e" x="52.30000000000001" y="54" width="330" height="1.5" fill="url(#le)"/>
-<rect class="linha d" x="617.7" y="54" width="330" height="1.5" fill="url(#ld)"/>
-<polygon class="gema" points="376.3,54.75 382.3,48.75 388.3,54.75 382.3,60.75" fill="#6A5ACD"/>
-<polygon class="gema" points="611.7,54.75 617.7,48.75 623.7,54.75 617.7,60.75" fill="#00D4FF"/>
-<circle class="faisca" style="--dx:-310px" cx="372.3" cy="54.75" r="2.5" fill="#FFFFFF"/>
-<circle class="faisca" style="--dx:310px" cx="627.7" cy="54.75" r="2.5" fill="#FFFFFF"/>
+<text class="num" x="500" y="22">REGRA Nº 1 · QUEM SOU</text>
+<rect class="linha e" x="53.80000000000001" y="63.5" width="300" height="3" fill="#C8301F" mask="url(#tracos)"/>
+<rect class="linha d" x="646.2" y="63.5" width="300" height="3" fill="#6FB3A5" mask="url(#tracos)"/>
+<mask id="tracos"><rect width="1000" height="104" fill="url(#padrao-tracos)"/></mask>
+<defs><pattern id="padrao-tracos" width="14" height="104" patternUnits="userSpaceOnUse"><rect width="9" height="104" fill="#FFFFFF"/></pattern></defs>
+<polygon class="gema" points="346.8,65 353.8,58 360.8,65 353.8,72" fill="#C8301F" stroke="#0C0B0A" stroke-width="1.5"/>
+<polygon class="gema" points="639.2,65 646.2,58 653.2,65 646.2,72" fill="#6FB3A5" stroke="#0C0B0A" stroke-width="1.5"/>
+<circle class="faisca" style="--dx:-280px" cx="341.8" cy="65" r="3" fill="#C8301F"/>
+<circle class="faisca" style="--dx:280px" cx="658.2" cy="65" r="3" fill="#6FB3A5"/>
+<g class="faixa">
+  <rect x="387.8" y="46" width="236.39999999999998" height="50" rx="4" fill="#6FB3A5" stroke="#0C0B0A" stroke-width="2.5"/>
+  <rect x="381.8" y="40" width="236.39999999999998" height="50" rx="4" fill="#C8301F" stroke="#0C0B0A" stroke-width="2.5"/>
+  <g fill="#0C0B0A" fill-opacity="0.35"><circle cx="563.2" cy="42.0" r="0.45"/><circle cx="570.2" cy="42.0" r="0.59"/><circle cx="577.2" cy="42.0" r="0.72"/><circle cx="584.2" cy="42.0" r="0.83"/><circle cx="591.2" cy="42.0" r="0.93"/><circle cx="598.2" cy="42.0" r="1.01"/><circle cx="605.2" cy="42.0" r="1.07"/><circle cx="612.2" cy="42.0" r="1.11"/><circle cx="566.7" cy="45.5" r="0.59"/><circle cx="573.7" cy="45.5" r="0.72"/><circle cx="580.7" cy="45.5" r="0.85"/><circle cx="587.7" cy="45.5" r="0.96"/><circle cx="594.7" cy="45.5" r="1.06"/><circle cx="601.7" cy="45.5" r="1.13"/><circle cx="608.7" cy="45.5" r="1.19"/><circle cx="615.7" cy="45.5" r="1.21"/><circle cx="563.2" cy="49.0" r="0.57"/><circle cx="570.2" cy="49.0" r="0.72"/><circle cx="577.2" cy="49.0" r="0.85"/><circle cx="584.2" cy="49.0" r="0.98"/><circle cx="591.2" cy="49.0" r="1.09"/><circle cx="598.2" cy="49.0" r="1.18"/><circle cx="605.2" cy="49.0" r="1.25"/><circle cx="612.2" cy="49.0" r="1.30"/><circle cx="559.7" cy="52.5" r="0.55"/><circle cx="566.7" cy="52.5" r="0.70"/><circle cx="573.7" cy="52.5" r="0.85"/><circle cx="580.7" cy="52.5" r="0.99"/><circle cx="587.7" cy="52.5" r="1.11"/><circle cx="594.7" cy="52.5" r="1.22"/><circle cx="601.7" cy="52.5" r="1.31"/><circle cx="608.7" cy="52.5" r="1.37"/><circle cx="615.7" cy="52.5" r="1.40"/><circle cx="556.2" cy="56.0" r="0.51"/><circle cx="563.2" cy="56.0" r="0.68"/><circle cx="570.2" cy="56.0" r="0.83"/><circle cx="577.2" cy="56.0" r="0.98"/><circle cx="584.2" cy="56.0" r="1.12"/><circle cx="591.2" cy="56.0" r="1.24"/><circle cx="598.2" cy="56.0" r="1.35"/><circle cx="605.2" cy="56.0" r="1.43"/><circle cx="612.2" cy="56.0" r="1.48"/><circle cx="552.7" cy="59.5" r="0.47"/><circle cx="559.7" cy="59.5" r="0.64"/><circle cx="566.7" cy="59.5" r="0.80"/><circle cx="573.7" cy="59.5" r="0.96"/><circle cx="580.7" cy="59.5" r="1.11"/><circle cx="587.7" cy="59.5" r="1.25"/><circle cx="594.7" cy="59.5" r="1.37"/><circle cx="601.7" cy="59.5" r="1.48"/><circle cx="608.7" cy="59.5" r="1.55"/><circle cx="615.7" cy="59.5" r="1.58"/><circle cx="556.2" cy="63.0" r="0.60"/><circle cx="563.2" cy="63.0" r="0.77"/><circle cx="570.2" cy="63.0" r="0.93"/><circle cx="577.2" cy="63.0" r="1.09"/><circle cx="584.2" cy="63.0" r="1.24"/><circle cx="591.2" cy="63.0" r="1.38"/><circle cx="598.2" cy="63.0" r="1.50"/><circle cx="605.2" cy="63.0" r="1.60"/><circle cx="612.2" cy="63.0" r="1.66"/><circle cx="552.7" cy="66.5" r="0.54"/><circle cx="559.7" cy="66.5" r="0.72"/><circle cx="566.7" cy="66.5" r="0.89"/><circle cx="573.7" cy="66.5" r="1.06"/><circle cx="580.7" cy="66.5" r="1.22"/><circle cx="587.7" cy="66.5" r="1.37"/><circle cx="594.7" cy="66.5" r="1.51"/><circle cx="601.7" cy="66.5" r="1.63"/><circle cx="608.7" cy="66.5" r="1.72"/><circle cx="615.7" cy="66.5" r="1.77"/><circle cx="549.2" cy="70.0" r="0.48"/><circle cx="556.2" cy="70.0" r="0.66"/><circle cx="563.2" cy="70.0" r="0.84"/><circle cx="570.2" cy="70.0" r="1.01"/><circle cx="577.2" cy="70.0" r="1.18"/><circle cx="584.2" cy="70.0" r="1.35"/><circle cx="591.2" cy="70.0" r="1.50"/><circle cx="598.2" cy="70.0" r="1.65"/><circle cx="605.2" cy="70.0" r="1.76"/><circle cx="612.2" cy="70.0" r="1.84"/><circle cx="552.7" cy="73.5" r="0.60"/><circle cx="559.7" cy="73.5" r="0.78"/><circle cx="566.7" cy="73.5" r="0.96"/><circle cx="573.7" cy="73.5" r="1.13"/><circle cx="580.7" cy="73.5" r="1.31"/><circle cx="587.7" cy="73.5" r="1.48"/><circle cx="594.7" cy="73.5" r="1.63"/><circle cx="601.7" cy="73.5" r="1.78"/><circle cx="608.7" cy="73.5" r="1.89"/><circle cx="615.7" cy="73.5" r="1.95"/><circle cx="549.2" cy="77.0" r="0.53"/><circle cx="556.2" cy="77.0" r="0.71"/><circle cx="563.2" cy="77.0" r="0.89"/><circle cx="570.2" cy="77.0" r="1.07"/><circle cx="577.2" cy="77.0" r="1.25"/><circle cx="584.2" cy="77.0" r="1.43"/><circle cx="591.2" cy="77.0" r="1.60"/><circle cx="598.2" cy="77.0" r="1.76"/><circle cx="605.2" cy="77.0" r="1.91"/><circle cx="612.2" cy="77.0" r="2.02"/><circle cx="545.7" cy="80.5" r="0.45"/><circle cx="552.7" cy="80.5" r="0.64"/><circle cx="559.7" cy="80.5" r="0.82"/><circle cx="566.7" cy="80.5" r="1.00"/><circle cx="573.7" cy="80.5" r="1.19"/><circle cx="580.7" cy="80.5" r="1.37"/><circle cx="587.7" cy="80.5" r="1.55"/><circle cx="594.7" cy="80.5" r="1.72"/><circle cx="601.7" cy="80.5" r="1.89"/><circle cx="608.7" cy="80.5" r="2.04"/><circle cx="615.7" cy="80.5" r="2.14"/><circle cx="549.2" cy="84.0" r="0.55"/><circle cx="556.2" cy="84.0" r="0.74"/><circle cx="563.2" cy="84.0" r="0.92"/><circle cx="570.2" cy="84.0" r="1.11"/><circle cx="577.2" cy="84.0" r="1.30"/><circle cx="584.2" cy="84.0" r="1.48"/><circle cx="591.2" cy="84.0" r="1.66"/><circle cx="598.2" cy="84.0" r="1.84"/><circle cx="605.2" cy="84.0" r="2.02"/><circle cx="612.2" cy="84.0" r="2.17"/><circle cx="545.7" cy="87.5" r="0.47"/><circle cx="552.7" cy="87.5" r="0.65"/><circle cx="559.7" cy="87.5" r="0.84"/><circle cx="566.7" cy="87.5" r="1.03"/><circle cx="573.7" cy="87.5" r="1.21"/><circle cx="580.7" cy="87.5" r="1.40"/><circle cx="587.7" cy="87.5" r="1.58"/><circle cx="594.7" cy="87.5" r="1.77"/><circle cx="601.7" cy="87.5" r="1.95"/><circle cx="608.7" cy="87.5" r="2.14"/><circle cx="615.7" cy="87.5" r="2.31"/></g>
+  <text class="tit" x="500" y="75" textLength="176.4" lengthAdjust="spacingAndGlyphs" stroke="#0C0B0A" stroke-width="4" stroke-linejoin="round" paint-order="stroke">SOBRE MIM</text>
+</g>
 </svg>
