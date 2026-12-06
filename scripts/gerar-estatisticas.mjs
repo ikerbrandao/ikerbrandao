@@ -153,7 +153,7 @@ function cartaoAtividade(u) {
       const x = X0 + (i % 3) * (TW + GX);
       const y = Y0 + Math.floor(i / 3) * (TH + GY);
       return `<g class="bloco" style="animation-delay:${(0.15 + i * 0.1).toFixed(2)}s">
-    <rect x="${x}" y="${y}" width="${TW}" height="${TH}" rx="12" fill="#FFFFFF" fill-opacity="0.035" stroke="${COR.borda}"/>
+    <rect x="${x}" y="${y}" width="${TW}" height="${TH}" rx="12" fill="${COR.painel}" stroke="${COR.borda}" stroke-width="1.5"/>
     <rect x="${x}" y="${y + 18}" width="3" height="${TH - 36}" rx="1.5" fill="${mt.cor}"/>
     <text class="valor" x="${x + 20}" y="${y + 42}">${num(mt.val)}</text>
     <text class="rotulo" x="${x + 20}" y="${y + 64}">${esc(mt.rot)}</text>
@@ -206,14 +206,9 @@ function cartaoAtividade(u) {
 
   const corpo = `
 <defs>${m.defs}
-  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
-    <stop offset="0" stop-color="${COR.mapa}" stop-opacity="0.35"/>
-    <stop offset="1" stop-color="${COR.mapa}" stop-opacity="0"/>
-  </linearGradient>
-  <linearGradient id="traco" gradientUnits="userSpaceOnUse" x1="${GX0}" x2="${GX1}">
-    <stop offset="0" stop-color="${COR.ferrugem}"/>
-    <stop offset="1" stop-color="${COR.mapa}"/>
-  </linearGradient>
+  <pattern id="area" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <circle cx="4" cy="4" r="1.6" fill="${COR.mapa}" fill-opacity="0.55"/>
+  </pattern>
   <clipPath id="revelar"><rect x="0" y="0" width="0" height="${H}"><animate attributeName="width" from="0" to="${W}" begin="0.8s" dur="2.2s" fill="freeze" calcMode="spline" keySplines=".6 0 .2 1" keyTimes="0;1"/></rect></clipPath>
 </defs>
 <style>
@@ -231,6 +226,7 @@ function cartaoAtividade(u) {
   @keyframes encher { to { stroke-dashoffset: var(--alvo) } }
   @keyframes pulso { 0% { transform: scale(1); opacity: .9 } 100% { transform: scale(3.2); opacity: 0 } }
 </style>
+${m.sombra}
 <g clip-path="url(#est-clip)">
   ${m.fundo}
   <text class="cab" x="32" y="42"><tspan class="c">//</tspan> RELATÓRIO DO PROJETO MAYHEM · ÚLTIMOS 12 MESES</text>
@@ -242,10 +238,10 @@ function cartaoAtividade(u) {
   <line x1="${GX0}" y1="${GY1}" x2="${GX1}" y2="${GY1}" stroke="${COR.borda}"/>
   <g clip-path="url(#revelar)">
     <path d="${area}" fill="url(#area)"/>
-    <path d="${linha}" fill="none" stroke="url(#traco)" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="${linha}" fill="none" stroke="${COR.ferrugem}" stroke-width="3" stroke-linejoin="round"/>
   </g>
-  <circle class="ponto" cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="4" fill="${COR.mapa}"/>
-  <circle cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="4" fill="${COR.mapa}" opacity="0"><animate attributeName="opacity" to="1" begin="2.8s" dur=".3s" fill="freeze"/></circle>
+  <circle class="ponto" cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="4" fill="${COR.ferrugem}"/>
+  <circle cx="${ultimo[0].toFixed(1)}" cy="${ultimo[1].toFixed(1)}" r="5" fill="${COR.texto}" stroke="${COR.tinta}" stroke-width="2" opacity="0"><animate attributeName="opacity" to="1" begin="2.8s" dur=".3s" fill="freeze"/></circle>
 </g>
 ${m.borda}`;
 
@@ -305,6 +301,7 @@ function cartaoLinguagens(u) {
   @keyframes crescer { from { transform: scaleX(0) } to { transform: scaleX(1) } }
   @keyframes subir { from { opacity: 0; transform: translateY(8px) } to { opacity: 1; transform: none } }
 </style>
+${m.sombra}
 <g clip-path="url(#lin-clip)">
   ${m.fundo}
   <text class="cab" x="32" y="42"><tspan class="c">//</tspan> LINGUAGENS MAIS USADAS NOS MEUS REPOSITÓRIOS</text>
