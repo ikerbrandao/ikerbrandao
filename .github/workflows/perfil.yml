@@ -40,8 +40,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/cobrinha-escura.svg?palette=github-dark&color_snake=#00D4FF&color_dots=#161B22,#2E2A5C,#4B3F9E,#6A5ACD,#00D4FF
-            dist/cobrinha-clara.svg?color_snake=#6A5ACD&color_dots=#EBEDF0,#D9D4FF,#A99CF0,#6A5ACD,#3B2F99
+            dist/cobrinha-escura.svg?palette=github-dark&color_snake=#E99AA3&color_dots=#161B22,#2A3F3B,#3F6B63,#5E9C90,#8FCFC2
+            dist/cobrinha-clara.svg?color_snake=#C9472F&color_dots=#EBEDF0,#CFE5DF,#8FC5B8,#4F9A8A,#2E5F5A
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

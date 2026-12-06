@@ -1,23 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="404" viewBox="0 0 1000 404" role="img" aria-label="Terminal: sobre Iker Brandão">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="554" viewBox="0 0 1000 554" role="img" aria-label="Terminal: sobre Iker Brandão">
 <title>Terminal: sobre Iker Brandão</title>
 <defs>
     <linearGradient id="ter-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0B0A1F"/>
-      <stop offset="1" stop-color="#0A1430"/>
+      <stop offset="0" stop-color="#100E0B"/>
+      <stop offset="1" stop-color="#0B1615"/>
     </linearGradient>
-    <linearGradient id="ter-borda" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="404">
-      <stop offset="0" stop-color="#6A5ACD"/>
-      <stop offset="0.5" stop-color="#00D4FF" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#A855F7"/>
+    <linearGradient id="ter-borda" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="554">
+      <stop offset="0" stop-color="#C9472F"/>
+      <stop offset="0.5" stop-color="#6FB3A5" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#4BA8DA"/>
     </linearGradient>
     <radialGradient id="ter-luz" cx="0.15" cy="0" r="0.9">
-      <stop offset="0" stop-color="#6A5ACD" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#6A5ACD" stop-opacity="0"/>
+      <stop offset="0" stop-color="#C9472F" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#C9472F" stop-opacity="0"/>
     </radialGradient>
-    <clipPath id="ter-clip"><rect width="1000" height="404" rx="18"/></clipPath></defs>
+    <clipPath id="ter-clip"><rect width="1000" height="554" rx="18"/></clipPath></defs>
 <style>
-  text { font: 400 17px 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; fill: #E6EDF3; }
-  .titulo { font-size: 13px; fill: #5B6390; text-anchor: middle; }
+  text { font: 400 17px 'JetBrains Mono', 'Fira Code', SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace; fill: #EFE6D2; }
+  .titulo { font-size: 13px; fill: #7D7262; text-anchor: middle; }
   .surgir { animation: surgir .3s ease both; }
   @keyframes surgir { from { opacity: 0 } to { opacity: 1 } }
   @keyframes digitar { from { transform: translateX(0) } to { transform: translateX(var(--d)) } }
@@ -27,33 +27,40 @@
   @keyframes piscar { 0% { opacity: 1 } 50% { opacity: 0 } }
 </style>
 <g clip-path="url(#ter-clip)">
-  <rect width="1000" height="404" fill="#0E1024"/>
+  <rect width="1000" height="554" fill="#12110E"/>
   <rect width="1000" height="44" fill="#FFFFFF" fill-opacity="0.03"/>
-  <line x1="0" y1="44" x2="1000" y2="44" stroke="#2A2858"/>
-  <circle cx="26" cy="22" r="6.5" fill="#FF5F57"/>
-  <circle cx="48" cy="22" r="6.5" fill="#FEBC2E"/>
-  <circle cx="70" cy="22" r="6.5" fill="#28C840"/>
-  <text class="titulo" x="500" y="27">iker@brandao: ~/perfil — zsh</text>
-  <g class="surgir" style="animation-delay:0.60s"><text x="32" y="92" textLength="163.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00D4FF">iker</tspan><tspan fill="#5B6390">@</tspan><tspan fill="#6A5ACD">brandao</tspan><tspan fill="#5B6390"> ~ </tspan><tspan fill="#A855F7">$</tspan></text></g>
-  <text x="205.39999999999998" y="92" textLength="61.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#E6EDF3">whoami</tspan></text>
-  <g class="digitar" style="--d:61.2px;animation:digitar 0.33s steps(6) 0.95s both"><rect x="204.39999999999998" y="76" width="73.2" height="22" fill="#0E1024"/><rect class="cursor-dig" x="205.39999999999998" y="77" width="9.2" height="20" fill="#00D4FF" style="animation:ativo 0.58s linear 0.95s"/></g>
-  <g class="surgir" style="animation-delay:1.58s"><text x="52.4" y="122" textLength="510.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#E6EDF3" font-weight="700">Iker Brandão</tspan><tspan fill="#9AA4C7"> — desenvolvedor full-stack autodidata</tspan></text></g>
-  <g class="surgir" style="animation-delay:2.05s"><text x="32" y="152" textLength="163.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00D4FF">iker</tspan><tspan fill="#5B6390">@</tspan><tspan fill="#6A5ACD">brandao</tspan><tspan fill="#5B6390"> ~ </tspan><tspan fill="#A855F7">$</tspan></text></g>
-  <text x="205.39999999999998" y="152" textLength="132.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#E6EDF3">cat sobre.txt</tspan></text>
-  <g class="digitar" style="--d:132.6px;animation:digitar 0.71s steps(13) 2.40s both"><rect x="204.39999999999998" y="136" width="144.6" height="22" fill="#0E1024"/><rect class="cursor-dig" x="205.39999999999998" y="137" width="9.2" height="20" fill="#00D4FF" style="animation:ativo 0.96s linear 2.40s"/></g>
-  <g class="surgir" style="animation-delay:3.42s"><text x="52.4" y="182" textLength="540.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#9AA4C7">Construo produtos reais do zero: da ideia à produção.</tspan></text></g>
-  <g class="surgir" style="animation-delay:3.54s"><text x="52.4" y="212" textLength="663.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#9AA4C7">Gosto de unir código, design e automação para resolver problemas.</tspan></text></g>
-  <g class="surgir" style="animation-delay:4.00s"><text x="32" y="242" textLength="163.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00D4FF">iker</tspan><tspan fill="#5B6390">@</tspan><tspan fill="#6A5ACD">brandao</tspan><tspan fill="#5B6390"> ~ </tspan><tspan fill="#A855F7">$</tspan></text></g>
-  <text x="205.39999999999998" y="242" textLength="91.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#E6EDF3">ls ./foco</tspan></text>
-  <g class="digitar" style="--d:91.8px;animation:digitar 0.49s steps(9) 4.35s both"><rect x="204.39999999999998" y="226" width="103.8" height="22" fill="#0E1024"/><rect class="cursor-dig" x="205.39999999999998" y="227" width="9.2" height="20" fill="#00D4FF" style="animation:ativo 0.74s linear 4.35s"/></g>
-  <g class="surgir" style="animation-delay:5.15s"><text x="52.4" y="272" textLength="632.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00D4FF" font-weight="700">saas/</tspan><tspan>      </tspan><tspan fill="#A855F7" font-weight="700">mobile/</tspan><tspan>      </tspan><tspan fill="#3DDC97" font-weight="700">web/</tspan><tspan>      </tspan><tspan fill="#FF5FD2" font-weight="700">automacao/</tspan><tspan>      </tspan><tspan fill="#FFC857" font-weight="700">arquitetura/</tspan></text></g>
-  <g class="surgir" style="animation-delay:5.62s"><text x="32" y="302" textLength="163.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00D4FF">iker</tspan><tspan fill="#5B6390">@</tspan><tspan fill="#6A5ACD">brandao</tspan><tspan fill="#5B6390"> ~ </tspan><tspan fill="#A855F7">$</tspan></text></g>
-  <text x="205.39999999999998" y="302" textLength="102.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#E6EDF3">echo $LEMA</tspan></text>
-  <g class="digitar" style="--d:102.0px;animation:digitar 0.55s steps(10) 5.97s both"><rect x="204.39999999999998" y="286" width="114.0" height="22" fill="#0E1024"/><rect class="cursor-dig" x="205.39999999999998" y="287" width="9.2" height="20" fill="#00D4FF" style="animation:ativo 0.80s linear 5.97s"/></g>
-  <g class="surgir" style="animation-delay:6.82s"><text x="52.4" y="332" textLength="397.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#3DDC97">&quot;Sempre entregando, sempre aprendendo.&quot;</tspan></text></g>
-  <g class="surgir" style="animation-delay:7.29s"><text x="32" y="362" textLength="163.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#00D4FF">iker</tspan><tspan fill="#5B6390">@</tspan><tspan fill="#6A5ACD">brandao</tspan><tspan fill="#5B6390"> ~ </tspan><tspan fill="#A855F7">$</tspan></text>
-    <rect class="cursor" x="205.39999999999998" y="347" width="9.2" height="20" fill="#00D4FF" style="animation-delay:7.29s"/></g>
+  <line x1="0" y1="44" x2="1000" y2="44" stroke="#3A342A"/>
+  <circle cx="26" cy="22" r="6.5" fill="#C9472F"/>
+  <circle cx="48" cy="22" r="6.5" fill="#D9C08A"/>
+  <circle cx="70" cy="22" r="6.5" fill="#6FB3A5"/>
+  <text class="titulo" x="500" y="27">iker@paperstreet: ~/clube — zsh</text>
+  <g class="surgir" style="animation-delay:0.60s"><text x="32" y="92" textLength="204.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5">iker</tspan><tspan fill="#7D7262">@</tspan><tspan fill="#C9472F">paperstreet</tspan><tspan fill="#7D7262"> ~ </tspan><tspan fill="#4BA8DA">$</tspan></text></g>
+  <text x="246.2" y="92" textLength="61.2" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#EFE6D2">whoami</tspan></text>
+  <g class="digitar" style="--d:61.2px;animation:digitar 0.27s steps(6) 0.95s both"><rect x="245.2" y="76" width="73.2" height="22" fill="#12110E"/><rect class="cursor-dig" x="246.2" y="77" width="9.2" height="20" fill="#6FB3A5" style="animation:ativo 0.52s linear 0.95s"/></g>
+  <g class="surgir" style="animation-delay:1.52s"><text x="52.4" y="122" textLength="510.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#EFE6D2" font-weight="700">Iker Brandão</tspan><tspan fill="#B5AA93"> — desenvolvedor full-stack autodidata</tspan></text></g>
+  <g class="surgir" style="animation-delay:1.99s"><text x="32" y="152" textLength="204.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5">iker</tspan><tspan fill="#7D7262">@</tspan><tspan fill="#C9472F">paperstreet</tspan><tspan fill="#7D7262"> ~ </tspan><tspan fill="#4BA8DA">$</tspan></text></g>
+  <text x="246.2" y="152" textLength="132.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#EFE6D2">cat sobre.txt</tspan></text>
+  <g class="digitar" style="--d:132.6px;animation:digitar 0.58s steps(13) 2.34s both"><rect x="245.2" y="136" width="144.6" height="22" fill="#12110E"/><rect class="cursor-dig" x="246.2" y="137" width="9.2" height="20" fill="#6FB3A5" style="animation:ativo 0.83s linear 2.34s"/></g>
+  <g class="surgir" style="animation-delay:3.23s"><text x="52.4" y="182" textLength="540.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B5AA93">Construo produtos reais do zero: da ideia à produção.</tspan></text></g>
+  <g class="surgir" style="animation-delay:3.35s"><text x="52.4" y="212" textLength="663.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#B5AA93">Gosto de unir código, design e automação para resolver problemas.</tspan></text></g>
+  <g class="surgir" style="animation-delay:3.82s"><text x="32" y="242" textLength="204.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5">iker</tspan><tspan fill="#7D7262">@</tspan><tspan fill="#C9472F">paperstreet</tspan><tspan fill="#7D7262"> ~ </tspan><tspan fill="#4BA8DA">$</tspan></text></g>
+  <text x="246.2" y="242" textLength="122.4" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#EFE6D2">ls -a ./foco</tspan></text>
+  <g class="digitar" style="--d:122.4px;animation:digitar 0.54s steps(12) 4.17s both"><rect x="245.2" y="226" width="134.4" height="22" fill="#12110E"/><rect class="cursor-dig" x="246.2" y="227" width="9.2" height="20" fill="#6FB3A5" style="animation:ativo 0.79s linear 4.17s"/></g>
+  <g class="surgir" style="animation-delay:5.01s"><text x="52.4" y="272" textLength="754.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5" font-weight="700">saas/</tspan><tspan>    </tspan><tspan fill="#4BA8DA" font-weight="700">mobile/</tspan><tspan>    </tspan><tspan fill="#9DB36C" font-weight="700">web/</tspan><tspan>    </tspan><tspan fill="#E99AA3" font-weight="700">automacao/</tspan><tspan>    </tspan><tspan fill="#D9C08A" font-weight="700">arquitetura/</tspan><tspan>    </tspan><tspan fill="#C9472F" font-weight="700">.projeto_mayhem/</tspan></text></g>
+  <g class="surgir" style="animation-delay:5.48s"><text x="32" y="302" textLength="204.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5">iker</tspan><tspan fill="#7D7262">@</tspan><tspan fill="#C9472F">paperstreet</tspan><tspan fill="#7D7262"> ~ </tspan><tspan fill="#4BA8DA">$</tspan></text></g>
+  <text x="246.2" y="302" textLength="142.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#EFE6D2">cat regras.txt</tspan></text>
+  <g class="digitar" style="--d:142.8px;animation:digitar 0.63s steps(14) 5.83s both"><rect x="245.2" y="286" width="154.8" height="22" fill="#12110E"/><rect class="cursor-dig" x="246.2" y="287" width="9.2" height="20" fill="#6FB3A5" style="animation:ativo 0.88s linear 5.83s"/></g>
+  <g class="surgir" style="animation-delay:6.76s"><text x="52.4" y="332" textLength="489.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#C9472F" font-weight="700">1ª regra:</tspan><tspan fill="#B5AA93"> você não fala sobre o clube do código.</tspan></text></g>
+  <g class="surgir" style="animation-delay:6.88s"><text x="52.4" y="362" textLength="489.6" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#C9472F" font-weight="700">2ª regra:</tspan><tspan fill="#B5AA93"> você </tspan><tspan fill="#EFE6D2" font-weight="700">NÃO</tspan><tspan fill="#B5AA93"> fala sobre o clube do código.</tspan></text></g>
+  <g class="surgir" style="animation-delay:7.00s"><text x="52.4" y="392" textLength="448.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#C9472F" font-weight="700">3ª regra:</tspan><tspan fill="#B5AA93"> se o build quebrar, a luta acabou.</tspan></text></g>
+  <g class="surgir" style="animation-delay:7.12s"><text x="52.4" y="422" textLength="612.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#C9472F" font-weight="700">8ª regra:</tspan><tspan fill="#B5AA93"> se é sua primeira noite no clube, você faz deploy.</tspan></text></g>
+  <g class="surgir" style="animation-delay:7.59s"><text x="32" y="452" textLength="204.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5">iker</tspan><tspan fill="#7D7262">@</tspan><tspan fill="#C9472F">paperstreet</tspan><tspan fill="#7D7262"> ~ </tspan><tspan fill="#4BA8DA">$</tspan></text></g>
+  <text x="246.2" y="452" textLength="102.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#EFE6D2">echo $LEMA</tspan></text>
+  <g class="digitar" style="--d:102.0px;animation:digitar 0.45s steps(10) 7.94s both"><rect x="245.2" y="436" width="114.0" height="22" fill="#12110E"/><rect class="cursor-dig" x="246.2" y="437" width="9.2" height="20" fill="#6FB3A5" style="animation:ativo 0.70s linear 7.94s"/></g>
+  <g class="surgir" style="animation-delay:8.69s"><text x="52.4" y="482" textLength="397.8" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#D9C08A">&quot;Sempre entregando, sempre aprendendo.&quot;</tspan></text></g>
+  <g class="surgir" style="animation-delay:9.15s"><text x="32" y="512" textLength="204.0" lengthAdjust="spacing" xml:space="preserve"><tspan fill="#6FB3A5">iker</tspan><tspan fill="#7D7262">@</tspan><tspan fill="#C9472F">paperstreet</tspan><tspan fill="#7D7262"> ~ </tspan><tspan fill="#4BA8DA">$</tspan></text>
+    <rect class="cursor" x="246.2" y="497" width="9.2" height="20" fill="#6FB3A5" style="animation-delay:9.15s"/></g>
 </g>
 
-  <rect x="0.75" y="0.75" width="998.5" height="402.5" rx="17.25" fill="none" stroke="url(#ter-borda)" stroke-width="1.5" stroke-opacity="0.8"/>
+  <rect x="0.75" y="0.75" width="998.5" height="552.5" rx="17.25" fill="none" stroke="url(#ter-borda)" stroke-width="1.5" stroke-opacity="0.8"/>
 </svg>
