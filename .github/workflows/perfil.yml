@@ -1,0 +1,54 @@
+name: Atualizar perfil
+
+# Gera as estatísticas e a cobrinha de contribuições e publica tudo na branch `output`.
+on:
+  schedule:
+    - cron: "17 */6 * * *" # a cada 6 horas
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Gerar estatísticas e linguagens
+        run: node scripts/gerar-estatisticas.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USUARIO: ${{ github.repository_owner }}
+
+      - name: Gerar cobrinha de contribuições
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/cobrinha-escura.svg?palette=github-dark&color_snake=#00D4FF&color_dots=#161B22,#2E2A5C,#4B3F9E,#6A5ACD,#00D4FF
+            dist/cobrinha-clara.svg?color_snake=#6A5ACD&color_dots=#EBEDF0,#D9D4FF,#A99CF0,#6A5ACD,#3B2F99
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publicar na branch output
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          branch: output
+          folder: dist
+          commit-message: "chore: atualizar artes do perfil [skip ci]"
+          single-commit: true
