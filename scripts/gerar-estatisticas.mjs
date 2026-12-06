@@ -13,6 +13,10 @@ const SAIDA = args.find((a) => !a.startsWith('--')) ?? 'dist';
 const EXEMPLO = args.includes('--exemplo');
 const USUARIO = process.env.USUARIO || process.env.GITHUB_REPOSITORY_OWNER || 'ikerbrandao';
 
+// Valores mínimos informados manualmente: a API, com o token do Actions, só enxerga
+// dados públicos. O cartão mostra sempre o maior entre a API e estes valores.
+const MINIMOS = { estrelas: 4, issues: 22 };
+
 const CONSULTA = `
 query($login: String!) {
   user(login: $login) {
@@ -137,8 +141,8 @@ function cartaoAtividade(u) {
     { rot: 'Contribuições', val: cc.contributionCalendar.totalContributions, cor: COR.mapa },
     { rot: 'Commits', val: cc.totalCommitContributions, cor: COR.camisa },
     { rot: 'Pull requests', val: cc.totalPullRequestContributions, cor: COR.oliva },
-    { rot: 'Issues', val: cc.totalIssueContributions, cor: COR.sabao },
-    { rot: 'Estrelas recebidas', val: estrelas, cor: COR.areia },
+    { rot: 'Issues', val: Math.max(cc.totalIssueContributions, MINIMOS.issues), cor: COR.sabao },
+    { rot: 'Estrelas recebidas', val: Math.max(estrelas, MINIMOS.estrelas), cor: COR.areia },
     { rot: 'Repositórios públicos', val: u.repositories.totalCount, cor: COR.ferrugem },
   ];
 
